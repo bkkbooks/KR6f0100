@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6f0100/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無量壽經優波提舍
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T26/T26n1524.xml
+    old_id: T26n1524
+hash: sha256:f8d789988f7ca3ce817ea8b3fcfbfa3e7f307db0237e81310a54946fa602db07
