@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0100_000.yaml, hash: 'sha256:f8d789988f7ca3ce817ea8b3fcfbfa3e7f307db0237e81310a54946fa602db07'}
-  - {seq: 1, filename: KR6f0100_001.yaml, hash: 'sha256:d584e98d32edeef4eb61de15146db2f0ef9ed4ffb39e35b7e7ce85036854e6c7'}
+  - {seq: 1, filename: KR6f0100_001.yaml, hash: 'sha256:c408f26ec2f648eee65031d526568c057e1c5ecddce3bf8e2ff70f1871d3e151'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6f0100_001.markers.yaml, hash: 'sha256:8804a774722d47555ecb40fac1b3263185659860c6d3142652a39dafe3933ff6'}
+  - {seq: 0, role: markers, filename: assets/KR6f0100_000.markers.yaml, hash: 'sha256:b51a9f56c3549223127bfb120109f26eddfa0bac499b67c4514b80870dbb762e'}
+  - {seq: 1, role: markers, filename: assets/KR6f0100_001.markers.yaml, hash: 'sha256:bc0c3621f0fc77b6188340bd2010fd74a97725b5e6baea587db5b4152b7d3d9a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 無量壽經優波提舍願生偈
   type: juan
   level: 1
-hash: sha256:3b83955cdb3c81b1d5759e73bac2aa07062196573d22b726b715437ecb3868fb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7eb5fd89cb4ca639d6bd55ee48219a6875b1bd3e93f69bee2f16fd87785ecd03
