@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6f0100/v1
 canonical_location: https://kanripo.org/bkk/KR6f0100/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 無量壽經優波提舍
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6f0100_000.yaml, hash: 'sha256:f8d789988f7ca3ce817ea8b3fcfbfa3e7f307db0237e81310a54946fa602db07'}
-  - {seq: 1, filename: KR6f0100_001.yaml, hash: 'sha256:c408f26ec2f648eee65031d526568c057e1c5ecddce3bf8e2ff70f1871d3e151'}
+  - {seq: 1, filename: KR6f0100_001.yaml, hash: 'sha256:4080358b4809b6a3d1b3a85fd2b6896d4ed2f76913ffc7a44f47285f4a516c16'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6f0100_000.markers.yaml, hash: 'sha256:b51a9f56c3549223127bfb120109f26eddfa0bac499b67c4514b80870dbb762e'}
-  - {seq: 1, role: markers, filename: assets/KR6f0100_001.markers.yaml, hash: 'sha256:bc0c3621f0fc77b6188340bd2010fd74a97725b5e6baea587db5b4152b7d3d9a'}
+  - {seq: 1, role: markers, filename: assets/KR6f0100_001.markers.yaml, hash: 'sha256:04a52d2f45e902b84d2a441bdddec9384635b6ce63e938288d936a1742741154'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 無量壽經優波提舍願生偈
   type: juan
   level: 1
-hash: sha256:7eb5fd89cb4ca639d6bd55ee48219a6875b1bd3e93f69bee2f16fd87785ecd03
+hash: sha256:a852299681df5479009f591c124db82072ada85dc048814d76e393e49a7e6ff1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
